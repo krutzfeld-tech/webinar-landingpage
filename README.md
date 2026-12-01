@@ -97,6 +97,10 @@ Stand der anderen Systeme am 01.12.2026, nur gelesen:
 - ActiveCampaign (Einladungen, Erinnerungen, Tag `webinar-2026-12-02-registered`): nicht geprüft, braucht die Anmeldung im Konto.
 - `assets/video/hero-teaser.mp4` (seit 13.11.2026 nicht mehr eingebunden) nennt am Ende weiter den 2. Dezember; nicht neu gebaut.
 
+### Dialog beim ersten Besuch (01.12.2026)
+
+Beim ersten Besuch öffnet sich nach 900 ms die Frage „Was beschreibt Dich am besten?“. Darunter stand zugleich der Anmeldeblock mit Termin und Knopf, auch live: `.formular{display:flex}` überstimmte das Attribut `hidden`. Behoben mit `.formular[hidden]{display:none}` am Ende von `assets/css/style.css`. Geprüft bei 390 und 1280 px in der Vorschau und im Live-Modus (Hostname per `--host-resolver-rules` auf den lokalen Server gelenkt): erster Besuch zeigt nur die Frage, eine Kachel schließt den Dialog, der Knopf öffnet das Formular (Vorschau) oder führt zur WebinarJam-Anmeldeseite (live). Für Bildschirmfotos einzelner Abschnitte die Seite mit `?ohne-weiche` aufrufen, sonst liegt der Dialog darüber.
+
 ## Gotcha statt Holling (17.11.2026)
 
 Martin: „Ersetze Holger Holling komplett mit Gotcha, füge unten noch pelvi-vibes hinzu. Auch das Hero Video sollte dem Design Overhaul von Gotcha entsprechen.“
