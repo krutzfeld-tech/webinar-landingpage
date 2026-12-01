@@ -1,7 +1,7 @@
 # Webinar-Landingpage „Testen statt bauen“
 
 Anmeldeseite für das Live-Webinar **„In 7 Tagen klickst Du Dich durch Deine App-Idee. Ohne vorab 5-stellig zu investieren.“**
-Mittwoch, 2. Dezember 2026, 11:00 Uhr (Europe/Zurich), Gastgeber Martin Krutzfeld.
+Mittwoch, 9. Dezember 2026, 11:00 Uhr (Europe/Zurich), Gastgeber Martin Krutzfeld. Am 01.12.2026 vom 2. auf den 9. Dezember verschoben; ältere Abschnitte unten nennen noch den 2. Dezember.
 
 Stand: **Fassung vom 13.11.2026** (aus `krutzfeld-webinar-lp.zip` übernommen, siehe unten), Erstentwurf vom 09.11.2026 nach dem Just-Close-Skill `webinar-landingpage` (Karte https://trello.com/c/dexwOimv).
 Reine statische Seite: kein Build, kein Framework, keine Aufrufe an fremde Server. Schrift und die Animationsbibliothek GSAP 3.12.5 liegen lokal.
@@ -85,7 +85,17 @@ Seit der Fassung vom 13.11.2026 heißt die Seite „In 7 Tagen klickst Du Dich d
 
 ## Termin ändern
 
-`assets/js/config.js` reicht nicht mehr allein. Fest im Code stehen zusätzlich: das Ticket in `index.html` (Datumskachel „Mi 02 Dez 2026“, „11:00 Uhr“, „60 Min.“, `data-countdown="2026-12-02T11:00:00+01:00"`), die Insel unten in `index.html` („Live · Mi, 2. Dez., 11 Uhr“, „60 Minuten plus Fragen“) und die Tageszählung der Insel in `assets/js/app.js` (`2026-12-02`, „um 11 Uhr“).
+`assets/js/config.js` reicht nicht mehr allein. Fest im Code stehen zusätzlich: das Ticket in `index.html` (Datumskachel „Mi 09 Dez 2026“, „11:00 Uhr“, „60 Min.“, `data-countdown="2026-12-09T11:00:00+01:00"`), die Insel unten in `index.html` („Live · Mi, 9. Dez., 11 Uhr“, „60 Minuten plus Fragen“), die Tageszählung der Insel in `assets/js/app.js` (`2026-12-09`, „um 11 Uhr“) und die beiden Beschreibungen im Kopf von `index.html` (`description`, `og:description`). Die Texte neben `data-ev` in `index.html` und `danke.html` sind nur der Stand ohne JavaScript, sie werden mitgezogen. Danach `?v=` an `config.js` und `app.js` erhöhen.
+
+### Verschiebung auf den 9. Dezember (01.12.2026)
+
+Martin: „Bitte das Datum für das Webinar auf der Landing page anpassen auf den 9.12 in einer Woche“. Umgestellt an allen Stellen oben, dazu `video/teaser.html` und `video/werbespot-skript.txt`. Uhrzeit bleibt 11:00 Uhr, Kalendereintrag 11 bis 13 Uhr.
+
+Stand der anderen Systeme am 01.12.2026, nur gelesen:
+- WebinarJam-Anmeldeseite: zeigt schon „Mittwoch, 9 Dezember 2026, 11:00“.
+- AddEvent (`links.kalenderAddEvent`, Knopf auf `danke.html`): zeigt noch „Wednesday, December 2, 11:00 AM – 1:00 PM (CET)“.
+- ActiveCampaign (Einladungen, Erinnerungen, Tag `webinar-2026-12-02-registered`): nicht geprüft, braucht die Anmeldung im Konto.
+- `assets/video/hero-teaser.mp4` (seit 13.11.2026 nicht mehr eingebunden) nennt am Ende weiter den 2. Dezember; nicht neu gebaut.
 
 ## Gotcha statt Holling (17.11.2026)
 

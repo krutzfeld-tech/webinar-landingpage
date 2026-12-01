@@ -3,10 +3,10 @@ window.LP = {
   event: {
     name: 'Live-Webinar',
     titel: 'In 7 Tagen klickst Du Dich durch Deine App-Idee',
-    startISO: '2026-12-02T11:00:00+01:00',   // Quelle: AddEvent (Europe/Zurich)
-    endeISO:  '2026-12-02T13:00:00+01:00',   // Termin wie in WebinarJam und AddEvent: 11 bis 13 Uhr (Fahrplan v07). Der Vortrag dauert 60 Minuten, danach Fragen.
-    datumKurz: 'Mi, 2. Dez. 2026',
-    datumLang: 'Mittwoch, 2. Dezember 2026',
+    startISO: '2026-12-09T11:00:00+01:00',   // Quelle: WebinarJam-Anmeldeseite (Europe/Zurich). Am 01.12.2026 vom 2. auf den 9. Dezember verschoben.
+    endeISO:  '2026-12-09T13:00:00+01:00',   // Termin wie in WebinarJam und AddEvent: 11 bis 13 Uhr (Fahrplan v07). Der Vortrag dauert 60 Minuten, danach Fragen.
+    datumKurz: 'Mi, 9. Dez. 2026',
+    datumLang: 'Mittwoch, 9. Dezember 2026',
     zeitText: '11:00\u00a0Uhr',
     dauerText: '60 Minuten plus Fragen',
     zeitzone: 'Europe/Zurich'

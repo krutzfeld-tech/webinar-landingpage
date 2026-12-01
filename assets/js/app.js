@@ -218,7 +218,7 @@
   var box = ins.querySelector('.insel-text'), t = document.getElementById('insel-tage');
   try {
     var heute = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Zurich' }).format(new Date());
-    var tage = Math.round((Date.parse('2026-12-02T00:00:00Z') - Date.parse(heute + 'T00:00:00Z')) / 86400000);
+    var tage = Math.round((Date.parse('2026-12-09T00:00:00Z') - Date.parse(heute + 'T00:00:00Z')) / 86400000);
     if (t) { if (tage > 1) t.textContent = 'Start in ' + tage + ' Tagen'; else if (tage === 1) t.textContent = 'Morgen um 11 Uhr'; else if (tage === 0) t.textContent = 'Heute um 11 Uhr'; }
   } catch (e) {}
   function an() { if (window.scrollY > 12) { ins.classList.add('da'); var ib = ins.querySelector('.insel-btn'); if (ib) setTimeout(function(){ ib.classList.add('ring-los'); }, 400); removeEventListener('scroll', an); } }
